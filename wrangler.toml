@@ -1,0 +1,14 @@
+name = "doom-tg"
+main = "src/index.ts"
+compatibility_date = "2024-11-01"
+
+# Create a Cloudflare KV namespace before deploying:
+#   npx wrangler kv namespace create GAME_KV
+# Replace the placeholder id below with the generated namespace ID.
+[[kv_namespaces]]
+binding = "GAME_KV"
+id = "6fa1a23b280943f5b9a0954938731313"
+
+# Set required secrets via Wrangler (never hardcode tokens or secrets here):
+#   npx wrangler secret put BOT_TOKEN
+#   npx wrangler secret put WEBHOOK_SECRET
